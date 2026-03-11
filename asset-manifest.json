@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/karo-pitch/static/css/main.19d8a860.css",
+    "main.js": "/karo-pitch/static/js/main.f8d02147.js",
+    "static/js/453.28f1fe3c.chunk.js": "/karo-pitch/static/js/453.28f1fe3c.chunk.js",
+    "index.html": "/karo-pitch/index.html",
+    "main.19d8a860.css.map": "/karo-pitch/static/css/main.19d8a860.css.map",
+    "main.f8d02147.js.map": "/karo-pitch/static/js/main.f8d02147.js.map",
+    "453.28f1fe3c.chunk.js.map": "/karo-pitch/static/js/453.28f1fe3c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.19d8a860.css",
+    "static/js/main.f8d02147.js"
+  ]
+}
